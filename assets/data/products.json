@@ -1,0 +1,50 @@
+[
+    {
+      "id": 1,
+      "name": "Kablosuz Kulaklık",
+      "category": "Ses Sistemleri",
+      "description": "Gürültü engelleme özelliği, güçlü bas performansı ve uzun pil ömrü ile günlük kullanım için ideal kablosuz kulaklık.",
+      "price": 1899.90,
+      "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+    },
+    {
+      "id": 2,
+      "name": "Mekanik Klavye",
+      "category": "Bilgisayar Aksesuarları",
+      "description": "RGB aydınlatmalı, dayanıklı tuş yapısına sahip mekanik klavye. Oyun ve çalışma için konforlu kullanım sunar.",
+      "price": 2499.90,
+      "imageUrl": "https://images.unsplash.com/photo-1587829741301-dc798b83add3"
+    },
+    {
+      "id": 3,
+      "name": "Gaming Mouse",
+      "category": "Bilgisayar Aksesuarları",
+      "description": "Ayarlanabilir DPI, ergonomik tasarım ve programlanabilir tuşlarla hassas kontrol sağlayan oyuncu faresi.",
+      "price": 1299.90,
+      "imageUrl": "https://images.unsplash.com/photo-1527814050087-3793815479db"
+    },
+    {
+      "id": 4,
+      "name": "Akıllı Saat",
+      "category": "Giyilebilir Teknoloji",
+      "description": "Günlük aktivite takibi, bildirim desteği, kalp ritmi ölçümü ve modern tasarımıyla akıllı saat.",
+      "price": 3299.90,
+      "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+    },
+    {
+      "id": 5,
+      "name": "Bluetooth Hoparlör",
+      "category": "Ses Sistemleri",
+      "description": "Taşınabilir yapısı, güçlü ses performansı ve uzun pil ömrüyle her yerde müzik keyfi sunar.",
+      "price": 1599.90,
+      "imageUrl": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1"
+    },
+    {
+      "id": 6,
+      "name": "Powerbank",
+      "category": "Mobil Aksesuarlar",
+      "description": "20.000 mAh kapasitesi ve hızlı şarj desteği sayesinde mobil cihazlarınızı gün boyunca şarjda tutar.",
+      "price": 1099.90,
+      "imageUrl": "https://images.unsplash.com/photo-1571330735066-03aaa9429d89?auto=format&fit=crop&w=800&q=80"
+    }
+  ]
